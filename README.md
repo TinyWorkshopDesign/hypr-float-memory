@@ -68,4 +68,4 @@ Tested on a MacBook Pro M1 (Asahi Linux, ARM64) with an external monitor.
 
 ## License
 
-MIT
+MITNC-1.0
